@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORMA — Strength &amp; Performance Studio</title>
+    <meta
+      name="description"
+      content="FORMA is a private strength, conditioning, and recovery studio built for deliberate physical performance."
+    />
+
+    <!-- Google Fonts: Bebas Neue (Display) & Inter Tight (Body/UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter+Tight:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="is-locked">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Film grain overlay -->
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <!-- Custom Desktop Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true">
+      <span class="cursor__label" id="cursor-label"></span>
+    </div>
+
+    <!-- 1. PRELOADER -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader__inner container">
+        <span class="label">FORMA STUDIO — EST. 2024</span>
+        <div class="preloader__counter display-xl" id="preloader-counter">000</div>
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="site-nav" id="site-nav">
+      <div class="site-nav__bar container">
+        <a href="#hero" class="site-nav__logo" aria-label="FORMA Home">FORMA</a>
+
+        <div class="site-nav__meta">
+          <span class="label site-nav__coords">51.5074° N / PRIVATE CLUB</span>
+          <button
+            type="button"
+            class="site-nav__toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-overlay"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="site-nav__toggle-text">Menu</span>
+            <span class="site-nav__toggle-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Full-screen Overlay Menu -->
+    <nav class="nav-overlay" id="nav-overlay" aria-label="Primary Navigation" aria-hidden="true">
+      <div class="nav-overlay__inner container">
+        <ul class="nav-overlay__list" role="list">
+          <li class="nav-overlay__item">
+            <a href="#manifesto" class="nav-overlay__link display-lg">
+              <span class="label nav-overlay__index">01</span>
+              <span>Philosophy</span>
+            </a>
+          </li>
+          <li class="nav-overlay__item">
+            <a href="#programs" class="nav-overlay__link display-lg">
+              <span class="label nav-overlay__index">02</span>
+              <span>Programs</span>
+            </a>
+          </li>
+          <li class="nav-overlay__item">
+            <a href="#space" class="nav-overlay__link display-lg">
+              <span class="label nav-overlay__index">03</span>
+              <span>The Space</span>
+            </a>
+          </li>
+          <li class="nav-overlay__item">
+            <a href="#coaches" class="nav-overlay__link display-lg">
+              <span class="label nav-overlay__index">04</span>
+              <span>Coaches</span>
+            </a>
+          </li>
+          <li class="nav-overlay__item">
+            <a href="#membership" class="nav-overlay__link display-lg">
+              <span class="label nav-overlay__index">05</span>
+              <span>Membership</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-overlay__footer">
+          <div>
+            <p class="label">Location</p>
+            <p class="nav-overlay__detail">14 Mercer Row, Tribeca — By Appointment</p>
+          </div>
+          <div>
+            <p class="label">Hours</p>
+            <p class="nav-overlay__detail">Mon–Sat 05:30 — 21:30 / Sun 07:00 — 16:00</p>
+          </div>
+          <div>
+            <p class="label">Direct</p>
+            <p class="nav-overlay__detail">concierge@formastudio.club</p>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- 2. HERO -->
+      <section class="hero" id="hero">
+        <div class="hero__media media-frame">
+          <img
+            src="/images/hero.jpg"
+            alt="FORMA concrete strength studio with calibrated barbell under directional light"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            class="hero__img"
+          />
+          <div class="hero__scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__content container">
+          <div class="hero__top-meta">
+            <span class="label">Strength &amp; Performance Architecture</span>
+            <span class="label">Limited to 180 Members</span>
+          </div>
+
+          <h1 class="hero__headline display-xl" aria-label="Built Under Tension">
+            <span class="line-mask"><span class="line-inner">Built</span></span>
+            <span class="line-mask"><span class="line-inner text-outline">Under</span></span>
+            <span class="line-mask"><span class="line-inner">Tension</span></span>
+          </h1>
+
+          <div class="hero__bottom">
+            <p class="hero__subcopy">
+              Uncompromising strength coaching, Olympic calibration, and contrast recovery inside a quiet architectural sanctuary.
+            </p>
+
+            <a
+              href="#membership"
+              class="btn-magnetic"
+              data-cursor="BOOK"
+              aria-label="Book a private session"
+            >
+              <span class="btn-magnetic__fill" aria-hidden="true"></span>
+              <span class="btn-magnetic__text">Book a session</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Slow Marquee -->
+        <div class="hero__marquee" aria-hidden="true">
+          <div class="hero__marquee-track">
+            <span>Strength</span><span class="hero__marquee-dot">/</span>
+            <span>Power</span><span class="hero__marquee-dot">/</span>
+            <span>Recovery</span><span class="hero__marquee-dot">/</span>
+            <span>Discipline</span><span class="hero__marquee-dot">/</span>
+            <span>Strength</span><span class="hero__marquee-dot">/</span>
+            <span>Power</span><span class="hero__marquee-dot">/</span>
+            <span>Recovery</span><span class="hero__marquee-dot">/</span>
+            <span>Discipline</span><span class="hero__marquee-dot">/</span>
+          </div>
+          <div class="hero__marquee-track" aria-hidden="true">
+            <span>Strength</span><span class="hero__marquee-dot">/</span>
+            <span>Power</span><span class="hero__marquee-dot">/</span>
+            <span>Recovery</span><span class="hero__marquee-dot">/</span>
+            <span>Discipline</span><span class="hero__marquee-dot">/</span>
+            <span>Strength</span><span class="hero__marquee-dot">/</span>
+            <span>Power</span><span class="hero__marquee-dot">/</span>
+            <span>Recovery</span><span class="hero__marquee-dot">/</span>
+            <span>Discipline</span><span class="hero__marquee-dot">/</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MANIFESTO -->
+      <section class="manifesto container" id="manifesto">
+        <div class="manifesto__grid">
+          <div class="manifesto__aside">
+            <span class="label">01 — Manifesto</span>
+          </div>
+          <div class="manifesto__body">
+            <p class="manifesto__statement" id="manifesto-text">
+              We reject spectacle. No mirrors to perform for, no fluorescent noise, no wasted movement. Every session at FORMA is measured in force, tempo, and recovery—engineered for those who treat physical capability as a lifelong craft.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROGRAMS (Pinned Horizontal Scroll on Desktop / Vertical Stack on Mobile) -->
+      <section class="programs" id="programs">
+        <div class="programs__header container">
+          <span class="label">02 — Disciplines</span>
+          <h2 class="programs__heading display-lg">
+            Four <span class="text-outline">Disciplines</span>
+          </h2>
+        </div>
+
+        <div class="programs__pin-wrap" id="programs-pin">
+          <div class="programs__track" id="programs-track">
+            <article class="program-panel" data-cursor="EXPLORE">
+              <div class="program-panel__media media-frame">
+                <img
+                  src="/images/program-strength.jpg"
+                  alt="Chalked hands gripping a knurled matte black barbell"
+                  width="960"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="program-panel__content">
+                <span class="program-panel__num text-outline" aria-hidden="true">01</span>
+                <div class="program-panel__info">
+                  <h3 class="program-panel__title">Strength</h3>
+                  <p class="program-panel__desc">
+                    Barbell progression, maximal force production, and structural resilience tracked across 12-week mesocycles.
+                  </p>
+                  <span class="label program-panel__meta">60 Min / Max 6 Athletes</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="program-panel" data-cursor="EXPLORE">
+              <div class="program-panel__media media-frame">
+                <img
+                  src="/images/program-conditioning.jpg"
+                  alt="Athlete pushing a matte black prowler sled across dark turf"
+                  width="960"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="program-panel__content">
+                <span class="program-panel__num text-outline" aria-hidden="true">02</span>
+                <div class="program-panel__info">
+                  <h3 class="program-panel__title">Conditioning</h3>
+                  <p class="program-panel__desc">
+                    Threshold intervals, sled work, and aerobic capacity calibrated to heart-rate zones rather than arbitrary fatigue.
+                  </p>
+                  <span class="label program-panel__meta">50 Min / Energy Systems</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="program-panel" data-cursor="EXPLORE">
+              <div class="program-panel__media media-frame">
+                <img
+                  src="/images/program-mobility.jpg"
+                  alt="Minimalist studio corner with wooden stall bars and controlled stretch"
+                  width="960"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="program-panel__content">
+                <span class="program-panel__num text-outline" aria-hidden="true">03</span>
+                <div class="program-panel__info">
+                  <h3 class="program-panel__title">Mobility</h3>
+                  <p class="program-panel__desc">
+                    End-range joint control, loaded stretching, and breath-led decompression to restore full articular range.
+                  </p>
+                  <span class="label program-panel__meta">45 Min / Articulation</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="program-panel" data-cursor="EXPLORE">
+              <div class="program-panel__media media-frame">
+                <img
+                  src="/images/program-coaching.jpg"
+                  alt="Coach and athlete reviewing barbell mechanics in dark concrete bay"
+                  width="960"
+                  height="1200"
+                  loading="lazy"
+                />
+              </div>
+              <div class="program-panel__content">
+                <span class="program-panel__num text-outline" aria-hidden="true">04</span>
+                <div class="program-panel__info">
+                  <h3 class="program-panel__title">1:1 Coaching</h3>
+                  <p class="program-panel__desc">
+                    Bespoke programming, force-plate diagnostics, and private bay access guided by a dedicated performance director.
+                  </p>
+                  <span class="label program-panel__meta">Private / Bespoke</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. THE SPACE -->
+      <section class="space container" id="space">
+        <div class="space__intro">
+          <span class="label">03 — Architecture</span>
+          <h2 class="space__heading display-lg">
+            Concrete, <span class="text-outline">Steel</span><br />&amp; Silence
+          </h2>
+          <p class="space__lead">
+            14,000 square feet of board-formed concrete, Eleiko competition platforms, and a subterranean contrast suite kept at 4°C and 92°C.
+          </p>
+        </div>
+
+        <div class="space__gallery">
+          <figure class="space__item space__item--1" data-speed="0.08">
+            <div class="space__media media-frame clip-reveal">
+              <img
+                src="/images/space-3.jpg"
+                alt="Brutalist concrete training hall with matte black power racks"
+                width="1440"
+                height="1080"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="space__caption label">01 / Main Strength Hall — 12 Custom Racks</figcaption>
+          </figure>
+
+          <figure class="space__item space__item--2" data-speed="-0.1">
+            <div class="space__media media-frame clip-reveal">
+              <img
+                src="/images/space-2.jpg"
+                alt="Calibrated matte black competition weight plates racked with precision"
+                width="900"
+                height="1200"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="space__caption label">02 / Calibrated Iron — 0.25g Tolerance</figcaption>
+          </figure>
+
+          <figure class="space__item space__item--3" data-speed="0.06">
+            <div class="space__media media-frame clip-reveal">
+              <img
+                src="/images/space-1.jpg"
+                alt="Dark honed slate cold plunge pool and charred wood sauna"
+                width="1600"
+                height="1000"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="space__caption label">03 / Contrast Suite — Slate Plunge &amp; Sauna</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 6. COACHES -->
+      <section class="coaches container" id="coaches">
+        <div class="coaches__header">
+          <span class="label">04 — Performance Directors</span>
+          <p class="coaches__note label">Hover or select to inspect</p>
+        </div>
+
+        <div class="coaches__wrap">
+          <div class="coaches__floating-portrait media-frame" id="coach-floating" aria-hidden="true">
+            <img src="/images/coach-1.jpg" alt="" width="600" height="800" id="coach-floating-img" />
+          </div>
+
+          <ul class="coaches__list" role="list">
+            <li class="coach-row" data-coach-img="/images/coach-1.jpg">
+              <button
+                type="button"
+                class="coach-row__trigger"
+                aria-expanded="false"
+                data-cursor="VIEW"
+              >
+                <span class="coach-row__name display-lg">Henrik Lindholm</span>
+                <span class="coach-row__role label">Head of Strength — Former National Powerlifting Coach</span>
+              </button>
+              <div class="coach-row__panel" hidden>
+                <div class="coach-row__mobile-img media-frame">
+                  <img
+                    src="/images/coach-1.jpg"
+                    alt="Portrait of Coach Henrik Lindholm"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="coach-row__bio">
+                  Fourteen years directing barbell mechanics and maximal strength blocks for track cyclists and Olympic lifters.
+                </p>
+              </div>
+            </li>
+
+            <li class="coach-row" data-coach-img="/images/coach-2.jpg">
+              <button
+                type="button"
+                class="coach-row__trigger"
+                aria-expanded="false"
+                data-cursor="VIEW"
+              >
+                <span class="coach-row__name display-lg">Sora Takahashi</span>
+                <span class="coach-row__role label">Conditioning &amp; Olympic Lifting</span>
+              </button>
+              <div class="coach-row__panel" hidden>
+                <div class="coach-row__mobile-img media-frame">
+                  <img
+                    src="/images/coach-2.jpg"
+                    alt="Portrait of Coach Sora Takahashi"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="coach-row__bio">
+                  Specializes in high-velocity snatch/clean mechanics and lactate threshold architecture for endurance athletes.
+                </p>
+              </div>
+            </li>
+
+            <li class="coach-row" data-coach-img="/images/coach-3.jpg">
+              <button
+                type="button"
+                class="coach-row__trigger"
+                aria-expanded="false"
+                data-cursor="VIEW"
+              >
+                <span class="coach-row__name display-lg">Marcus Vance</span>
+                <span class="coach-row__role label">Biomechanics &amp; Mobility</span>
+              </button>
+              <div class="coach-row__panel" hidden>
+                <div class="coach-row__mobile-img media-frame">
+                  <img
+                    src="/images/coach-3.jpg"
+                    alt="Portrait of Coach Marcus Vance"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="coach-row__bio">
+                  Former physiotherapy lead focusing on force-plate asymmetry correction, spine hygiene, and end-range strength.
+                </p>
+              </div>
+            </li>
+
+            <li class="coach-row" data-coach-img="/images/coach-4.jpg">
+              <button
+                type="button"
+                class="coach-row__trigger"
+                aria-expanded="false"
+                data-cursor="VIEW"
+              >
+                <span class="coach-row__name display-lg">Elena Rostova</span>
+                <span class="coach-row__role label">Recovery &amp; Autonomous Systems</span>
+              </button>
+              <div class="coach-row__panel" hidden>
+                <div class="coach-row__mobile-img media-frame">
+                  <img
+                    src="/images/coach-4.jpg"
+                    alt="Portrait of Coach Elena Rostova"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                  />
+                </div>
+                <p class="coach-row__bio">
+                  Directs HRV-guided deload protocols, contrast therapy dosing, and respiratory downregulation.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 7. MEMBERSHIP -->
+      <section class="membership container" id="membership">
+        <div class="membership__header">
+          <span class="label">05 — Membership</span>
+          <h2 class="membership__heading display-lg">
+            Three <span class="text-outline">Tiers</span>
+          </h2>
+        </div>
+
+        <div class="membership__grid">
+          <article class="tier">
+            <div class="tier__top">
+              <span class="label">01 / Foundation</span>
+              <h3 class="tier__name">Open Floor</h3>
+            </div>
+            <div class="tier__price">
+              <span class="tier__amount">$340</span>
+              <span class="label">/ month</span>
+            </div>
+            <ul class="tier__features" role="list">
+              <li>Unlimited studio &amp; calibrated platform access</li>
+              <li>Daily contrast suite (4°C plunge &amp; 92°C sauna)</li>
+              <li>Quarterly force-plate movement screen</li>
+              <li>Private locker &amp; technical laundry service</li>
+            </ul>
+            <a href="#final-cta" class="tier__cta label" data-cursor="APPLY">Apply for Open Floor →</a>
+          </article>
+
+          <article class="tier tier--featured">
+            <div class="tier__top">
+              <span class="label tier__badge">02 / Recommended</span>
+              <h3 class="tier__name">Atelier</h3>
+            </div>
+            <div class="tier__price">
+              <span class="tier__amount">$620</span>
+              <span class="label">/ month</span>
+            </div>
+            <ul class="tier__features" role="list">
+              <li>Everything in Open Floor</li>
+              <li>Unlimited coached small-group sessions (max 6)</li>
+              <li>12-week individualized strength mesocycle</li>
+              <li>Bi-monthly HRV &amp; bloodwork review</li>
+            </ul>
+            <a href="#final-cta" class="tier__cta label" data-cursor="APPLY">Apply for Atelier →</a>
+          </article>
+
+          <article class="tier">
+            <div class="tier__top">
+              <span class="label">03 / Bespoke</span>
+              <h3 class="tier__name">Private Director</h3>
+            </div>
+            <div class="tier__price">
+              <span class="tier__amount">$1,450</span>
+              <span class="label">/ month</span>
+            </div>
+            <ul class="tier__features" role="list">
+              <li>Everything in Atelier</li>
+              <li>Three 1:1 private bay sessions per week</li>
+              <li>Dedicated Performance Director on call</li>
+              <li>Custom travel &amp; recovery programming</li>
+            </ul>
+            <a href="#final-cta" class="tier__cta label" data-cursor="APPLY">Inquire for Private →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8. TESTIMONIALS -->
+      <section class="testimonials container" id="testimonials" aria-label="Member Perspectives">
+        <div class="testimonials__header">
+          <span class="label">06 — Perspectives</span>
+          <div class="testimonials__controls">
+            <button
+              type="button"
+              class="testimonials__btn"
+              id="quote-prev"
+              aria-label="Previous quote"
+              data-cursor="PREV"
+            >
+              ←
+            </button>
+            <span class="label testimonials__counter" id="quote-counter">01 / 03</span>
+            <button
+              type="button"
+              class="testimonials__btn"
+              id="quote-next"
+              aria-label="Next quote"
+              data-cursor="NEXT"
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonials__stage" aria-live="polite">
+          <blockquote class="testimonials__quote" id="quote-text">
+            “FORMA stripped away everything theatrical about modern fitness. Within six months my deadlift climbed forty kilos and my resting heart rate dropped eight beats.”
+          </blockquote>
+          <p class="testimonials__author label" id="quote-author">
+            Julian K. — Architectural Partner, Member since 2024
+          </p>
+        </div>
+      </section>
+
+      <!-- 9. FINAL CTA -->
+      <section class="final-cta container" id="final-cta">
+        <span class="label">07 — Private Assessment</span>
+        <a
+          href="mailto:concierge@formastudio.club?subject=FORMA%20Private%20Assessment"
+          class="final-cta__link display-xl"
+          data-cursor="BOOK"
+        >
+          <span class="final-cta__base" aria-hidden="true">Book Your Trial</span>
+          <span class="final-cta__fill" aria-hidden="true">Book Your Trial</span>
+          <span class="sr-only">Book Your Trial</span>
+        </a>
+        <p class="final-cta__sub">
+          New member intakes open on the first of each month. Schedule a 60-minute baseline assessment.
+        </p>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <span class="site-footer__logo">FORMA</span>
+          <p class="label">Strength &amp; Performance Studio</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="label">Studio</span>
+          <p>14 Mercer Row, Tribeca<br />New York, NY 10013</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="label">Hours</span>
+          <p>Mon–Sat 05:30 — 21:30<br />Sun 07:00 — 16:00</p>
+        </div>
+        <div class="site-footer__col">
+          <span class="label">Contact</span>
+          <p>
+            <a href="mailto:concierge@formastudio.club">concierge@formastudio.club</a><br />
+            <span>+1 (212) 555-0194</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span class="label">© 2026 FORMA Studio LLC</span>
+        <span class="label">Privacy / Terms</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
