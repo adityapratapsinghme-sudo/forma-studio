@@ -1,6 +1,6 @@
-# FORMA — Strength & Performance Studio
+# JUST FIT PRO — Strength & Performance Studio
 
-A bespoke, editorial web experience for **FORMA**, a private strength, conditioning, and recovery studio.
+A bespoke, editorial web experience for **JUST FIT PRO**, a private strength, conditioning, and recovery studio.
 
 ## Tech Stack
 - **Vite** (vanilla ES modules)

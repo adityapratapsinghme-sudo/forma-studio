@@ -7,7 +7,7 @@ import gsap from 'gsap';
 
 const QUOTES = [
   {
-    text: '“FORMA stripped away everything theatrical about modern fitness. Within six months my deadlift climbed forty kilos and my resting heart rate dropped eight beats.”',
+    text: '“JUST FIT PRO stripped away everything theatrical about modern fitness. Within six months my deadlift climbed forty kilos and my resting heart rate dropped eight beats.”',
     author: 'Julian K. — Architectural Partner, Member since 2024'
   },
   {
